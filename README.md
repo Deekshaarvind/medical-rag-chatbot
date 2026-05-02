@@ -27,14 +27,23 @@ A simple AI-powered medical assistant that uses Retrieval-Augmented Generation (
 ## 📂 Project Structure
 medical-rag-project/
 │
+
 ├── app/
+
 │ ├── ui.py # Streamlit UI
+
 │ ├── create_db.py # Database creation script
+
 │ ├── merge_data.py
+
 │ └── main.py
+
 │
+
 ├── data/ # Datasets
+
 ├── .gitignore
+
 └── README.md
 
 
