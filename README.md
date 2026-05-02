@@ -79,6 +79,7 @@ This system is for educational purposes only and should not be used for real med
 
 ---
 
-## 👨‍💻 Author
 
-Developed as part of internship project.
+
+(Developed as part of internship project.)
+
